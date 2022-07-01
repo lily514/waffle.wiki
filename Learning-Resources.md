@@ -2,3 +2,6 @@ The purpose of this project is professional development. I will keep relevant re
 
 * Creating a node react app and launching to heroku
   * https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
+
+* Waffle icon
+  * https://www.emojisky.com/desc/1861543
