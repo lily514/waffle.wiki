@@ -1,0 +1,4 @@
+The purpose of this project is professional development. I will keep relevant resources that helped me build this app here.
+
+* Creating a node react app and launching to heroku
+  * https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
