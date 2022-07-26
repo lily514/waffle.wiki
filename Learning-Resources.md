@@ -5,3 +5,6 @@ The purpose of this project is professional development. I will keep relevant re
 
 * Waffle icon
   * https://www.emojisky.com/desc/1861543
+
+* Redux
+  * https://www.freecodecamp.org/news/how-to-use-redux-in-your-react-typescript-app/
